@@ -12,19 +12,19 @@ reports can be generated.
 
 ### Problems you need to solve with your DataBase Design.
 - -------------------------------------------------------
-1. Lack of Unique Identifiers.
-2. Disconnected Relationships.
-3. Invalid or Ambiguous Data Entries.
-4. Unregulated Scheduling.
-5. Open Access to sensitive patient information.
-6. Disconnected Reporting.
-
+1. Lack of Unique Identifiers: Create Primary Keys.
+2. Disconnected Relationships: Connect relevant tables to each other with Foreign and Primary Keys.
+3. Invalid or Ambiguous Data Entries: Add Data types by default constraints such as DateOfBirth -> date, appointmenttime -> datetime, etc. Add Checks so selection should be made out of limited options available.
+4. Unregulated Scheduling:
+5. Open Access to sensitive patient information:
+6. Disconnected Reporting:
+   
 ### Schema Design: We will create tables from the main dataset.
 - -------------------------------------------------------------
-1. Department
-2. Doctors
-3. Patient
-4. Appointments
-5. Prescription
-6. Bill
-7. LabReports
+1. Department: departmentID & name
+2. Doctors:    doctorID, name, specialization, role, departmentID
+3. Patient:    patientID, name, DateOfBirth, Gender, PhoneNo
+4. Appointments:  appointmentID, patientID, doctorID, appointmenttime, status
+5. Prescription:  prescriptionID, appointmentID, medication, dosage
+6. Bill:          billID, appointmentID, amount, paid, billDate
+7. LabReports:    reportID, appointmentID, reportData, createDate
