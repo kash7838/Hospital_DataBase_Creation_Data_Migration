@@ -11,6 +11,7 @@ Database should also support business rules that govern how appointments are man
 reports can be generated.
 
 ### Problems you need to solve with your DataBase Design.
+- -------------------------------------------------------
 1. Lack of Unique Identifiers.
 2. Disconnected Relationships.
 3. Invalid or Ambiguous Data Entries.
@@ -19,6 +20,7 @@ reports can be generated.
 6. Disconnected Reporting.
 
 ### Schema Design: We will create tables from the main dataset.
+- -------------------------------------------------------------
 1. Department
 2. Doctors
 3. Patient
