@@ -26,10 +26,10 @@ reports can be generated.
    
 ### Schema Design: We will create tables from the main dataset.
 - -------------------------------------------------------------
-1. Department: departmentID & name
-2. Doctors:    doctorID, name, specialization, role, departmentID
-3. Patient:    patientID, name, DateOfBirth, Gender, PhoneNo
-4. Appointments:  appointmentID, patientID, doctorID, appointmenttime, status
-5. Prescription:  prescriptionID, appointmentID, medication, dosage
-6. Bill:          billID, appointmentID, amount, paid, billDate
-7. LabReports:    reportID, appointmentID, reportData, createDate
+1. Department ->       [departmentID, name]
+2. Doctors ->          [doctorID, name, specialization, role, departmentID]
+3. Patient ->          [patientID, name, DateOfBirth, Gender, PhoneNo]
+4. Appointments ->     [appointmentID, patientID, doctorID, appointmenttime, status]
+5. Prescription ->     [prescriptionID, appointmentID, medication, dosage]
+6. Bill ->             [billID, appointmentID, amount, paid, billDate]
+7. LabReports ->       [reportID, appointmentID, reportData, createDate]
