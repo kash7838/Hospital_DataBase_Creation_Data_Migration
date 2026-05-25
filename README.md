@@ -12,10 +12,15 @@ reports can be generated.
 
 ### Problems you need to solve with your DataBase Design.
 - -------------------------------------------------------
-1. Lack of Unique Identifiers: Create Primary Keys.
-2. Disconnected Relationships: Connect relevant tables to each other with Foreign and Primary Keys.
-3. Invalid or Ambiguous Data Entries: Add Data types by default constraints such as DateOfBirth -> date, appointmenttime -> datetime, etc. Add Checks so selection should be made out of limited options available.
+1. Lack of Unique Identifiers:
+   - Create Primary Keys.
+2. Disconnected Relationships:
+   - Connect relevant tables to each other with Foreign and Primary Keys.
+3. Invalid or Ambiguous Data Entries:
+   - Add Data types by default constraints such as DateOfBirth -> date, appointmenttime -> datetime, etc.
+   - Add Checks so selection shouldbe made out of limited options available.
 4. Unregulated Scheduling:
+   - Create triggers to notify back data or doctor gets another appointment on the same time.
 5. Open Access to sensitive patient information:
 6. Disconnected Reporting:
    
