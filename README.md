@@ -9,3 +9,11 @@ system guides what tables to develop and this data should also be migrated into 
 
 Database should also support business rules that govern how appointments are managed, how doctors can access patient_data, and how department-wise revenuce
 reports can be generated.
+
+### Problems you need to solve with your DataBase Design.
+1. Lack of Unique Identifiers.
+2. Disconnected Relationships.
+3. Invalid or Ambiguous Data Entries.
+4. Unregulated Scheduling.
+5. Open Access to sensitive patient information.
+6. Disconnected Reporting.
