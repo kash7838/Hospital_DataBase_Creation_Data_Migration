@@ -20,7 +20,7 @@ reports can be generated.
    - Add Data types by default constraints such as DateOfBirth -> date, appointmenttime -> datetime, etc.
    - Add Checks so selection shouldbe made out of limited options available.
 4. Unregulated Scheduling:
-   - Create triggers to notify back data or doctor gets another appointment on the same time.
+   - Create trigger to notify back data or doctor gets another appointment on the same time.
 5. Open Access to sensitive patient information:
 6. Disconnected Reporting:
    
