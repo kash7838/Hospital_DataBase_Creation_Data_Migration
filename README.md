@@ -1,6 +1,6 @@
 # 🏥 Hospital DataBase Creation Data Migration 
 
-## Problem
+## Statement
 The Hospital was keeping all its records using `Excel` File. Operations have scaled and this method has become inefficient, error-prone, difficult to manage.
 Now we are moving RDBMS(Relational Database Management System) to improve `data integerity`, `scalability` and `performance`.
 
