@@ -17,3 +17,12 @@ reports can be generated.
 4. Unregulated Scheduling.
 5. Open Access to sensitive patient information.
 6. Disconnected Reporting.
+
+### Schema Design: We will create tables from the main dataset.
+1. Department
+2. Doctors
+3. Patient
+4. Appointments
+5. Prescription
+6. Bill
+7. LabReports
