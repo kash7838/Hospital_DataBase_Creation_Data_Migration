@@ -22,7 +22,9 @@ reports can be generated.
 4. Unregulated Scheduling:
    - Create trigger to notify back data or doctor gets another appointment on the same time.
 5. Open Access to sensitive patient information:
-6. Disconnected Reporting:
+   - Create Store Procedure where only senior doctor has access to all patients but other doctors have access to only their own patients.
+7. Disconnected Reporting:
+   - Create Store Procedure to generate monthly revenue reports for each department.
    
 ### Schema Design: We will create tables from the main dataset.
 - -------------------------------------------------------------
